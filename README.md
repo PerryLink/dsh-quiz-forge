@@ -1,5 +1,9 @@
 # dsh-quiz-forge
 
+[![npm version](https://img.shields.io/npm/v/dsh-quiz-forge?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-quiz-forge)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
+[![dshfind downloads](https://dshfind.com/api/badge/PerryLink/dsh-quiz-forge?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-quiz-forge?ref=badge)
+
 简体中文 | [English](README-en.md)
 
 **面向 DeepSeek Harness 的离线题库管理、确定性约束组卷与学情诊断插件：支持 Markdown 题库反解析、精确总分与难度配比组卷（排除近期已考题）、客观题批量阅卷、班级薄弱知识点诊断及学生卷/答案卷分离导出。**
@@ -33,6 +37,11 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-quiz-forge'
 > 把 `./exams/math-bank.md` 导入本地题库，排除上次月考的 5 道题，按易 30%、中 50%、难 20% 组一套精确 100 分的期中卷，分别导出学生打印卷和教师答案解析卷。
 
 卸载请执行 `dsh plugin --profile <name> remove dsh-quiz-forge`。
+
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
 
 ## 核心能力
 
@@ -75,7 +84,7 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-quiz-forge'
 
 - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`
-- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`cordis ^4.0.0`
+- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ
 
