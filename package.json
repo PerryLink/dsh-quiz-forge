@@ -1,6 +1,6 @@
 {
   "name": "dsh-quiz-forge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local question bank parser, constraint-based exam assembler, objective grader, and weak-topic diagnostician for DSH",
   "license": "Apache-2.0",
   "author": "PerryLink",
@@ -73,5 +73,13 @@
     "@deepseek-ai/dsh-tools": "0.4.0-alpha.1",
     "@types/node": "^24.0.0",
     "typescript": "^5.8.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PerryLink/dsh-quiz-forge.git"
+  },
+  "homepage": "https://github.com/PerryLink/dsh-quiz-forge#readme",
+  "bugs": {
+    "url": "https://github.com/PerryLink/dsh-quiz-forge/issues"
   }
 }
