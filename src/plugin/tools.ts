@@ -84,6 +84,7 @@ export function createQuizForgeTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       return boundedJson(assembleExamPaper(args))
     },
@@ -114,6 +115,7 @@ export function createQuizForgeTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       const submissions = args.submissions.map((s) => ({
         studentId: s.studentId,
@@ -135,6 +137,7 @@ export function createQuizForgeTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       const submissions = args.submissions.map((s) => ({
         studentId: s.studentId,

@@ -9,7 +9,7 @@
 **面向 DeepSeek Harness 的离线题库管理、确定性约束组卷与学情诊断插件：支持 Markdown 题库反解析、精确总分与难度配比组卷（排除近期已考题）、客观题批量阅卷、班级薄弱知识点诊断及学生卷/答案卷分离导出。**
 
 <!-- automd:compat -->
-DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Apache-2.0 · Zero native deps
+DSH `>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式） · Node `^24.22.3 || >=26.13.1` · Apache-2.0 · Zero native deps
 <!-- /automd:compat -->
 
 > **双轴隐私边界**：轴1 执行隔离：`Plugin Local-Only`（题库、试卷、学生作答与成绩统计全部在本机离线运行，零学生数据外泄）；轴2 端到端数据边界：`Egress: Unknown (Host-Managed)`（班级成绩分布与薄弱知识点诊断报告会进入宿主 LLM 上下文，建议用学号/匿名代号替代真实姓名）。
@@ -82,8 +82,8 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-quiz-forge'
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**：`>=24.9.0 <25 || >=26.13.1`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式）
+- **Node.js**：`^24.22.3 || >=26.13.1`
 - **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ
