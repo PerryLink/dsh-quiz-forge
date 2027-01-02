@@ -1,6 +1,6 @@
 {
   "name": "dsh-quiz-forge",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Local question bank parser, constraint-based exam assembler, objective grader, and weak-topic diagnostician for DSH",
   "license": "Apache-2.0",
   "author": "PerryLink",
