@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "离线题库组卷与学情诊断",
+    "description": "面向 DeepSeek Harness 的离线题库管理、确定性约束组卷与学情诊断插件：支持 Markdown 题库反解析、精确总分与难度配比组卷、客观题批量阅卷、薄弱知识点诊断及学生卷/答案卷分离导出。",
+    "detail": "docs/MARKET-zh.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Offline Exam Assembler & Grader",
+    "description": "Local Markdown question-bank parser, deterministic constraint-based exam assembler, batch objective grader, weak-topic diagnostician, and separate student/answer-key exporter for DeepSeek Harness.",
+    "detail": "docs/MARKET-en.md"
+  }
+}
